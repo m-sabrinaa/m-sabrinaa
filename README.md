@@ -17,7 +17,8 @@
 ### Core Knowledge
 - Data Structures & Algorithms  
 - Object-Oriented Programming  
-- Database Fundamentals  
+- Database Fundamentals
+- Web Development (Frontend)
 
 ---
 
