@@ -2,7 +2,7 @@
 
 🎓 B.Sc. in Computer Science & Engineering  
 🏫 Jahangirnagar University  
-📍 3rd Year, 1st Semester  
+📍 3rd Year, 2nd Semester  
 
 ---
 
